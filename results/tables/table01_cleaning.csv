@@ -1,0 +1,5 @@
+Cleaning step,Rows
+Raw rows,16533
+After removing exact duplicates,16533
+After keeping listings dated 2025-01-01 or later,16524
+"After 5,000 <= price/m2 <= 500,000",16515

@@ -1,0 +1,5 @@
+numpy>=1.22
+pandas>=1.5
+matplotlib>=3.5
+streamlit>=1.30   # web interface (app.py)
+catboost>=1.2     # optional: only for the library baseline (Experiment 7)

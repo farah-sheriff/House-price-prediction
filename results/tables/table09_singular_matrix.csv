@@ -1,0 +1,5 @@
+Method,Status,Test MAPE (%),Test R2 (log),Largest |θ|
+Naive inverse (XᵀX)⁻¹,ran,inf,,7.20608574317115e+16
+Safe least squares (pinv fallback),ran,30.346580355913872,0.803106046079327,2.3886922279000142
+Gradient descent,ran,30.34657630380574,0.8031062552407202,2.3886922279000133
+Least squares after dropping duplicated columns (used everywhere else),ran,30.346580355913776,0.8031060460793281,2.3886922279000147
