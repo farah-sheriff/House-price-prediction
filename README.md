@@ -174,7 +174,7 @@ All settings are constants at the top of `run_experiments.py` (`SEED = 42`, `SEE
 `src/data_prep.py` (`MIN_DATE`, price-per-m² limits, `TOP_N`). Tested with Python 3.13,
 NumPy 2.5, pandas 3.0, Matplotlib 3.11 and CatBoost 1.2.
 
-## 8. References (for the report)
+## 8. References 
 
 * S. Russell and P. Norvig, *Artificial Intelligence: A Modern Approach*, 4th ed., Pearson, 2021 (Ch. 19.6, linear regression).
 * PropertyFinder Egypt, buy listings, https://www.propertyfinder.eg (data collected by the team, 2026).
